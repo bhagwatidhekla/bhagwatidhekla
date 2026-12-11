@@ -35,5 +35,4 @@ Python · SQL · Snowflake · Power BI · Tableau · Excel · Google Colab · Ge
 
 Open to ESG consulting and advisory projects, full-time roles and ESG product teams.
 
-<!-- EDIT: replace YOUR-LINKEDIN with your LinkedIn profile link -->
-[LinkedIn](https://www.linkedin.com/in/YOUR-LINKEDIN) · [Portfolio](https://bhagwatidhekla.github.io)
+[LinkedIn](https://www.linkedin.com/in/bhagwati-dhekla/) · [Email](mailto:bdhekla22@gmail.com) · [Portfolio](https://bhagwatidhekla.github.io)
